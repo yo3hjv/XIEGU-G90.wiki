@@ -3,8 +3,7 @@ Welcome to the XIEGU-G90 wiki!
 Board revision: V2.0.7 GA103
 2520
 
-FRONT PANEL UNIT		
-STM32F103RCT6 - QFP64		
+###  uC pinouts and signals	
 		
 <p>&nbsp;</p>
 <table style="border: none;border-collapse: collapse;width:299pt;">
@@ -84,25 +83,10 @@ STM32F103RCT6 - QFP64
             <td style="color:black;font-size:15px;font-weight:400;font-style:normal;text-decoration:none;font-family:Calibri, sans-serif;text-align:general;vertical-align:bottom;border:none;"><br></td>
         </tr>
     </tbody>
-</table>****
+</table>
+
 	
-DB9 connector between MAIN UNIT and FRONT PANEL	
-
-td, th {
-  border: 1px solid #dddddd;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-}
-</style>
-</head>
-<body>
-
-<h2>HTML Table</h2>
-
+ ### DB9 connector between MAIN UNIT and FRONT PANEL	
 <table>
   <tr>
     <th>Pin</th>
@@ -137,6 +121,4 @@ tr:nth-child(even) {
 </table>
 
 </body>
-</html>
-
-
+</html>## 
