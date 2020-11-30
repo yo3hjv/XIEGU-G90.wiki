@@ -13,7 +13,7 @@ Board revision: V2.0.7 GA103
             <td style="color:black;font-size:15px;font-weight:400;font-style:normal;text-decoration:none;font-family:Calibri, sans-serif;text-align:general;vertical-align:bottom;border:none;width:173pt;"><br></td>
         </tr>
         <tr>
-            <td colspan="3" style='color:#24292E;font-size:21px;font-weight:400;font-style:normal;text-decoration:none;font-family:"Segoe UI", sans-serif;text-align:general;vertical-align:bottom;border:none;height:23.35pt;'>STM32F103RCT6 - QFP64</td>
+            <td colspan="3" style='color:#24292E;font-size:21px;font-weight:400;font-style:normal;text-decoration:none;font-family:"Segoe UI", sans-serif;text-align:general;vertical-align:bottom;border:none;height:23.35pt;'>STM32F103RCT6 - LQFP64</td>
         </tr>
         <tr>
             <td style="color:black;font-size:15px;font-weight:400;font-style:normal;text-decoration:none;font-family:Calibri, sans-serif;text-align:general;vertical-align:bottom;border:none;height:14.35pt;"><br></td>
