@@ -85,5 +85,68 @@ STM32F103RCT6 - QFP64
         </tr>
     </tbody>
 </table>****
-		
+	
+DB9 connector between MAIN UNIT and FRONT PANEL	
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+</style>
+</head>
+<body>
+
+<h2>HTML Table</h2>
+
+<table>
+  <tr>
+    <th>Pin</th>
+    <th>Description</th>
+   
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>8V after POWER ON</td>
+  
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>USART From PANEL to MAIN UNIT</td>
+  
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>USART From MAIN UNIT to PANEL</td>
+ 
+   </tr>
+  <tr>
+    <td>4</td>
+    <td>Vdd on stand  by /POWER COMMAND/ 3V3 on POWER ON</td>
+    
+      </tr>
+  <tr>
+    <td>5</td>
+    <td>GND</td>
+    
+
+</table>
+
+</body>
+</html>
+
 
