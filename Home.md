@@ -110,7 +110,7 @@ Board revision: V2.0.7 GA103
    </tr>
   <tr>
     <td>4</td>
-    <td>Vdd on stand  by /POWER COMMAND/ 3V3 on POWER ON</td>
+    <td>Vcc (13.8V) on stand  by /POWER COMMAND/ 3V3 on POWER ON</td>
     
       </tr>
   <tr>
