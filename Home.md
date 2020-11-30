@@ -88,16 +88,6 @@ STM32F103RCT6 - QFP64
 	
 DB9 connector between MAIN UNIT and FRONT PANEL	
 
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
 td, th {
   border: 1px solid #dddddd;
   text-align: left;
