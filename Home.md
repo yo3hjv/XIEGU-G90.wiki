@@ -120,7 +120,7 @@ Board revision: V2.0.7 GA103
 </table>
 
 Audio switch circuit
-![Xiegu G90 Audio switch](https://1.bp.blogspot.com/-pzAdyxSKluk/X93OFNrWHEI/AAAAAAAAm5w/LdNZOM_kY10WYpNC9vqUydVMXVVwVSkkwCLcBGAsYHQ/s694/Schema.jpg)
+![Xiegu G90 Audio switch](https://1.bp.blogspot.com/-4hcvjXuX7e0/X93qDtwEhCI/AAAAAAAAm6M/AEI4UV3QG6M9glg4NtD2sfUFjLnZZnsBQCLcBGAsYHQ/s719/Schema.jpg)
 
 </body>
 </html>## 
