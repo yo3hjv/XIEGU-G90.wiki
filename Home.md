@@ -1,4 +1,3 @@
-Welcome to the XIEGU-G90 wiki!
 
 Board revision: V2.0.7 GA103
 2520
@@ -119,6 +118,9 @@ Board revision: V2.0.7 GA103
     
 
 </table>
+
+Audio switch circuit
+![Xiegu G90 Audio switch](https://1.bp.blogspot.com/-pzAdyxSKluk/X93OFNrWHEI/AAAAAAAAm5w/LdNZOM_kY10WYpNC9vqUydVMXVVwVSkkwCLcBGAsYHQ/s694/Schema.jpg)
 
 </body>
 </html>## 
