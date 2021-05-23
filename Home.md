@@ -1,6 +1,10 @@
 
-Board revision: V2.0.7 GA103
+## Board revision: V2.0.7 GA103
 2520
+### 
+### 
+###  LCD Display: KD018QQTBN009-RT
+###  Link to manufacturer: http://en.tft-tft.com/product/detail?id=19 
 
 ###  uC pinouts and signals	
 		
